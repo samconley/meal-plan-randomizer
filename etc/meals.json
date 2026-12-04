@@ -53,8 +53,8 @@
                 "hummus"
             ],
             "sides": null,
-            "lastUsed": "2026-10-08T19:39:12.342987493Z",
-            "struck": false
+            "lastUsed": "2026-12-04T08:26:50.728217447Z",
+            "struck": true
         },
         {
             "name": "Pesto Turkey Burgers",
@@ -295,8 +295,8 @@
                 "grated parmesan cheese"
             ],
             "sides": null,
-            "lastUsed": "2026-10-15T17:59:28.030185919Z",
-            "struck": false
+            "lastUsed": "2026-12-04T08:26:56.697086135Z",
+            "struck": true
         },
         {
             "name": "One Pot Chicken and Vegetables Skillet",
@@ -401,8 +401,8 @@
                 "potato chips",
                 "potato salad"
             ],
-            "lastUsed": "2026-10-01T19:15:12.803281309Z",
-            "struck": false
+            "lastUsed": "2026-12-04T08:26:53.576799045Z",
+            "struck": true
         }
     ]
 }
